@@ -245,6 +245,9 @@ body>.suite-game-banner{width:min(calc(100% - 24px),720px);margin:12px auto 10px
 #waste .card.waste-fan{left:8px;width:calc(100% - 16px);transform:translateX(var(--waste-shift,0px))}
 #waste .card.waste-fan:not(.waste-front){pointer-events:none;filter:brightness(.88)}
 #waste .card.waste-front{z-index:3}
+
+/* Center-first typography. Existing explicit left/right rules remain for readable tables, long instructions and icon-led rows. */
+body { text-align: center; }
 </style>
 </head><body><main class="shell">
 <div class="suite-game-banner"><img src="./hero-banner.svg" width="900" height="300" alt="" aria-hidden="true" decoding="async"></div>
